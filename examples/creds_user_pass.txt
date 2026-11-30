@@ -1,0 +1,10 @@
+CORP\alice:P@ssw0rd1!
+CORP\alice_adm:P@ssw0rd1!
+CORP\bob:Summer2024!
+CORP\charlie:4rfv5tgb!
+CORP\dave:AcmeCorp2025
+CORP\eve:eve123
+CORP\grace:StrongPass!99
+CORP\grace_history0:StrongPass!99
+CORP\grace_history1:OldPass!88
+CORP\heidi:$HEX[504073733a31]

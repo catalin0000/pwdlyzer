@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pwdlyser"
+version = "0.1.0"
+description = "Python port of Pwdlyser (Password Analyser) CLI and library"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-3.0-or-later" }
+dependencies = [
+    "requests>=2.28.0",
+]
+
+[project.scripts]
+pwdlyser = "pwdlyser.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["pwdlyser*"]
+
+[tool.setuptools.package-data]
+pwdlyser = ["data/*.txt"]
